@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/translations-proxy/translations/:file",
+      "destination": "/static/translations/:file"
+    }
+  ]
+}
